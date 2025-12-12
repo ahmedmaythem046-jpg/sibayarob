@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تبني حيوانات في العراق - صبا يعرب">
+    <title>صبا يعرب | لتبني الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-paw"></i> صبا يعرب
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">رسالتنا</a></li>
+            <li><a href="#gallery">الأصدقاء</a></li>
+            <li><a href="#contact">تبنى الآن</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="bounce-in">صديقك المفضل.. <span class="highlight">بانتظارك</span></h1>
+            <p class="fade-in">ساهم في إنقاذ حياة. تبنَّ كلباً أو قطة اليوم وامنحهم المنزل الدافئ الذي يستحقونه في
+                العراق.</p>
+            <a href="#gallery" class="btn primary-btn pulse-btn">شاهد الحيوانات المتاحة <i
+                    class="fa-solid fa-heart"></i></a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">من نحن</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-house-medical"></i>
+                    </div>
+                    <h3>رعاية صحية</h3>
+                    <p>جميع حيواناتنا مفحوصة طبياً وخالية من الأمراض وتتلقى كامل اللقاحات.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>هدف إنساني</h3>
+                    <p>نعمل بجهد لتقليل الحيوانات السائبة في شوارع العراق وتوفير حياة كريمة لها.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-people-roof"></i>
+                    </div>
+                    <h3>مجتمع داعم</h3>
+                    <p>نساعدك في اختيار الصديق الأنسب لنمط حياتك ونقدم لك النصائح بعد التبني.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">أبحث عن منزل</h2>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="cat">قطط <i class="fa-solid fa-cat"></i></button>
+                <button class="filter-btn" data-filter="dog">كلاب <i class="fa-solid fa-dog"></i></button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Animal Card 1 -->
+                <div class="animal-card" data-category="cat">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="قطة">
+                        <span class="badge cat">قطة</span>
+                    </div>
+                    <div class="info">
+                        <h3>لولو</h3>
+                        <p class="breed">شيرازي ميكس</p>
+                        <p class="details"><i class="fa-solid fa-venus"></i> أنثى | 1 سنة</p>
+                        <button class="adopt-btn">طلب تبني</button>
+                    </div>
+                </div>
+
+                <!-- Animal Card 2 -->
+                <div class="animal-card" data-category="dog">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="كلب">
+                        <span class="badge dog">كلب</span>
+                    </div>
+                    <div class="info">
+                        <h3>روكي</h3>
+                        <p class="breed">جيرمن شيبرد</p>
+                        <p class="details"><i class="fa-solid fa-mars"></i> ذكر | 2 سنة</p>
+                        <button class="adopt-btn">طلب تبني</button>
+                    </div>
+                </div>
+
+                <!-- Animal Card 3 -->
+                <div class="animal-card" data-category="cat">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="قطة">
+                        <span class="badge cat">قطة</span>
+                    </div>
+                    <div class="info">
+                        <h3>سكر</h3>
+                        <p class="breed">بلدي (إنقاذ)</p>
+                        <p class="details"><i class="fa-solid fa-mars"></i> ذكر | 6 أشهر</p>
+                        <button class="adopt-btn">طلب تبني</button>
+                    </div>
+                </div>
+
+                <!-- Animal Card 4 -->
+                <div class="animal-card" data-category="dog">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="كلب">
+                        <span class="badge dog">كلب</span>
+                    </div>
+                    <div class="info">
+                        <h3>بيلا</h3>
+                        <p class="breed">هاسكي</p>
+                        <p class="details"><i class="fa-solid fa-venus"></i> أنثى | 3 سنوات</p>
+                        <button class="adopt-btn">طلب تبني</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">استمارة التبني</h2>
+            <div class="form-wrapper">
+                <form id="adoptionForm">
+                    <div class="form-group">
+                        <label>الاسم الكامل</label>
+                        <input type="text" placeholder="أدخل اسمك" required>
+                    </div>
+                    <div class="form-group">
+                        <label>رقم الهاتف</label>
+                        <input type="tel" placeholder="07xxxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label>اسم الحيوان الذي تود تبنيه</label>
+                        <select>
+                            <option>لولو (قطة)</option>
+                            <option>روكي (كلب)</option>
+                            <option>سكر (قطة)</option>
+                            <option>بيلا (كلب)</option>
+                            <option>آخر</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>هل لديك تجربة سابقة مع الحيوانات؟</label>
+                        <textarea rows="3" placeholder="حدثنا قليلاً..."></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn full-width">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p>جميع الحقوق محفوظة &copy; 2024 صبا يعرب لتبني الحيوانات</p>
+            <p class="made-with">صنع بحب <i class="fa-solid fa-heart" style="color: #ff6b6b;"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
